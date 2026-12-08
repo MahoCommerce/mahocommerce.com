@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "issues": {
     "all_time": {
       "count": 227,
@@ -31,14 +31,14 @@
     "headline_features": 116
   },
   "pull_requests": {
-    "merged": 1263,
+    "merged": 1266,
     "merged_latest_release": 171
   },
-  "open_issues": 14,
-  "open_bugs": 0,
+  "open_issues": 15,
+  "open_bugs": 1,
   "vulnerabilities": {
     "critical": 0,
     "high": 0
   },
-  "tests": 8880
+  "tests": 8915
 }
