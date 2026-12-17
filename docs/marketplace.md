@@ -705,9 +705,12 @@ Discover and install powerful modules to enhance your Maho store. All modules ar
     <div class="app-card" data-category="developer-tools">
         <span class="app-category">Developer Tools</span>
         <h3 class="app-title">Theme Kit</h3>
-        <p class="app-description">A template to package and ship a Maho frontend theme as a Composer module. Includes code quality tools, CI checks and a --pack option for the theme build command, which copies the built assets back into the package.</p>
+        <p class="app-description">Developer-only toolkit for Maho storefront themes. Adds a /theme-kit-dev preview page, limited to the developer IP allowlist, where the active theme renders its base UI elements, from buttons and forms to product cards and carousels. Also adds a --pack option to the theme build command. Install it in require-dev, so it stays out of production.</p>
         <div class="app-footer">
             <div class="app-actions">
+                <button class="app-button app-button-primary" onclick="showInstallModal('--dev empiricompany/maho-theme-kit')">
+                    ↓ Install
+                </button>
                 <a href="https://github.com/empiricompany/maho-theme-kit" class="app-button app-button-primary" target="_blank">
                     View Details →
                 </a>
