@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "issues": {
     "all_time": {
-      "count": 233,
+      "count": 234,
       "median_hours": 6.2,
       "within_24h": 79,
       "within_48h": 85,
@@ -25,20 +25,20 @@
   },
   "releases": {
     "feature": 14,
-    "patch": 11,
+    "patch": 12,
     "first": "24.9.0",
     "latest": "26.11.0",
     "headline_features": 116
   },
   "pull_requests": {
-    "merged": 1299,
+    "merged": 1302,
     "merged_latest_release": 171
   },
-  "open_issues": 14,
-  "open_bugs": 0,
+  "open_issues": 15,
+  "open_bugs": 1,
   "vulnerabilities": {
     "critical": 0,
     "high": 0
   },
-  "tests": 9208
+  "tests": 9228
 }
