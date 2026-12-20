@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "issues": {
     "all_time": {
       "count": 234,
@@ -31,7 +31,7 @@
     "headline_features": 116
   },
   "pull_requests": {
-    "merged": 1302,
+    "merged": 1303,
     "merged_latest_release": 171
   },
   "open_issues": 15,
