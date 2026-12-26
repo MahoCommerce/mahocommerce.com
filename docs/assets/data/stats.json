@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "issues": {
     "all_time": {
-      "count": 239,
-      "median_hours": 6.4,
-      "within_24h": 79,
-      "within_48h": 85,
+      "count": 244,
+      "median_hours": 6.8,
+      "within_24h": 77,
+      "within_48h": 84,
       "within_7d": 96
     },
     "last_12_months": {
-      "count": 217,
-      "median_hours": 5.6,
-      "within_24h": 81,
+      "count": 222,
+      "median_hours": 6.1,
+      "within_24h": 79,
       "within_48h": 86,
       "within_7d": 97
     },
     "bugs": {
-      "count": 19,
-      "median_hours": 7.5,
-      "within_24h": 74,
-      "within_48h": 95,
+      "count": 20,
+      "median_hours": 8.0,
+      "within_24h": 70,
+      "within_48h": 90,
       "within_7d": 100
     }
   },
@@ -31,14 +31,14 @@
     "headline_features": 116
   },
   "pull_requests": {
-    "merged": 1336,
+    "merged": 1342,
     "merged_latest_release": 171
   },
-  "open_issues": 24,
+  "open_issues": 18,
   "open_bugs": 2,
   "vulnerabilities": {
     "critical": 0,
     "high": 0
   },
-  "tests": 9577
+  "tests": 9591
 }
