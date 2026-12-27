@@ -28,9 +28,9 @@ description: Maho is the open-source, self-hosted ecommerce platform you actuall
         <span><span class="mh-bullet">●</span> Forever free</span>
       </div>
       <div class="mh-ctas">
-        <a class="mh-btn mh-btn-solid" href="demo/">Try the live demo
+        <a class="mh-btn mh-btn-solid" href="about/demo/">Try the live demo
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="mh-btn mh-btn-line" href="getting-started/">Get started</a>
+        <a class="mh-btn mh-btn-line" href="about/getting-started/">Get started</a>
         <a class="mh-btn mh-btn-ghost" href="https://discord.gg/dWgcVUFTrS">Join the community</a>
       </div>
       <div class="mh-steps" id="mh-hero-steps">
@@ -218,7 +218,7 @@ description: Maho is the open-source, self-hosted ecommerce platform you actuall
           <a class="mh-tab is-active" role="tab" aria-selected="true" data-mode="store" href="about/themes/">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9 4.5 4h15L21 9M4 9v10a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V9M4 9h16M9 13a3 3 0 0 0 6 0"/></svg>
             <span>Storefront</span></a>
-          <a class="mh-tab" role="tab" aria-selected="false" data-mode="admin" href="demo/">
+          <a class="mh-tab" role="tab" aria-selected="false" data-mode="admin" href="about/demo/">
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
             <span>Admin</span></a>
         </div>
@@ -279,7 +279,7 @@ description: Maho is the open-source, self-hosted ecommerce platform you actuall
 
 
     <p class="mh-shots-caption" data-mh-mode="store"><a class="mh-btn mh-btn-line" href="about/themes/">Compare all eleven themes <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
-    <p class="mh-shots-caption" data-mh-mode="admin" hidden><a class="mh-btn mh-btn-line" href="demo/">Try it in the live demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+    <p class="mh-shots-caption" data-mh-mode="admin" hidden><a class="mh-btn mh-btn-line" href="about/demo/">Try it in the live demo <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
   </div>
 </section>
 
@@ -869,9 +869,9 @@ Choose the database that fits your infrastructure. **MySQL**, **MariaDB**, **Pos
     <h2><span class="mh-mark">Ready to build the future of your ecommerce?</span></h2>
     <p>Whether you're launching your first store, delivering client projects, or building custom solutions, Maho gives you the foundation to succeed.</p>
     <div class="mh-ctas">
-      <a class="mh-btn mh-btn-solid" href="getting-started/">Get started with Maho
+      <a class="mh-btn mh-btn-solid" href="about/getting-started/">Get started with Maho
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="mh-btn mh-btn-line" href="demo/">Try the demo</a>
+      <a class="mh-btn mh-btn-line" href="about/demo/">Try the demo</a>
       <a class="mh-btn mh-btn-ghost" href="https://discord.gg/dWgcVUFTrS">Join the community</a>
     </div>
   </div>

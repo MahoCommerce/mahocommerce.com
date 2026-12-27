@@ -1,6 +1,18 @@
 {% extends "base.html" %}
 
 {#
+  The theme adds the full site name to every title, and Google cuts the result.
+  The homepage keeps the full site name. The other pages end with the brand only.
+#}
+{% block htmltitle %}
+  {% if page and page.title and not page.is_homepage %}
+    <title>{{ page.meta.seo_title or page.meta.title or page.title | striptags }} - Maho</title>
+  {% else %}
+    <title>{{ config.site_name }}</title>
+  {% endif %}
+{% endblock %}
+
+{#
   Self-hosted brand fonts.
 
   The faces used to load from fonts.googleapis.com, which exposed every

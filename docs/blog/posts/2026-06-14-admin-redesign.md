@@ -1,4 +1,5 @@
 ---
+description: 'The Maho admin panel has a complete redesign with first-class dark mode, WCAG AA contrast and one design system for grids, forms and dialogs.'
 date: 2026-06-14
 categories:
   - Feature spotlight

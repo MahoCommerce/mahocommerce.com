@@ -1,4 +1,5 @@
 ---
+description: 'Why Magento 1 language packs were outdated and scattered for 15 years, and how Maho first generated its own high-quality translations.'
 date: 2024-09-08
 categories:
   - Feature spotlight

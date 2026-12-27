@@ -1,4 +1,5 @@
 ---
+description: 'The first week of Maho: the website, automatic phpDoc generation, a new CLI tool and a new approach to the file structure of the M1 platform.'
 date: 2024-08-01
 categories:
   - Development log

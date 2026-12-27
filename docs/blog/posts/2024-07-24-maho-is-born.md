@@ -1,4 +1,5 @@
 ---
+description: 'Maho was born on 24 July 2024: a new open source ecommerce platform for developers and merchants who want an alternative to the existing platforms.'
 date: 2024-07-24
 categories:
   - Development log

@@ -1,4 +1,5 @@
 ---
+description: 'The NLnet Foundation funds Maho through the NGI TALER Fund. The grant secures more than a year of dedicated development of the open source platform.'
 date: 2026-07-08
 categories:
   - News

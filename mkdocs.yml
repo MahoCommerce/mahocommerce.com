@@ -35,6 +35,7 @@ extra_javascript:
 hooks:
   - hooks/maho_docs.py
   - hooks/stats.py
+  - hooks/seo.py
 
 plugins:
   # Downloads external assets at build time and serves them from this origin,

@@ -1,4 +1,5 @@
 ---
+description: 'Maho rebuilt its language packs from scratch. There are now 13 official languages, with new packs for Danish, Finnish and Swedish.'
 date: 2026-06-01
 categories:
   - Feature spotlight
