@@ -4,10 +4,14 @@
   without this hook they all share the site description, and some share a title.
 - The redirects plugin writes HTML pages that redirect in the browser. Cloudflare Pages reads
   _redirects and answers with a 301 first. The HTML pages stay, for the local preview.
+- MkDocs gives every page the date of the build in the sitemap. The date of the last commit that
+  changed the page replaces it.
 """
 
 import os
 import re
+import subprocess
+from functools import lru_cache
 
 from mkdocs.plugins import event_priority
 
@@ -41,6 +45,60 @@ def on_page_markdown(markdown, page, config, files):
     page.meta['seo_title'] = title
     page.meta['description'] = description
     return markdown
+
+
+def _git(directory, *arguments):
+    return subprocess.run(['git', '-C', directory, *arguments], capture_output=True, text=True, check=True).stdout
+
+
+@lru_cache
+def _repository(directory):
+    try:
+        return os.path.realpath(_git(directory, 'rev-parse', '--show-toplevel').strip())
+    except (OSError, subprocess.CalledProcessError):
+        return None
+
+
+# The cache makes the rebuilds of mkdocs serve fast.
+@lru_cache
+def _commit_dates(repository):
+    """Return {path: date of the last commit} for the Markdown files, or {} without the full history."""
+    try:
+        # The oldest commit of a shallow clone seems to add every file, so its date is false.
+        if _git(repository, 'rev-parse', '--is-shallow-repository').strip() == 'true':
+            return {}
+        # Without --no-renames, git downloads the old contents of the files in the Maho clone.
+        log = _git(repository, 'log', '--no-renames', '--format=@%cs', '--name-only', '--', '*.md')
+    except (OSError, subprocess.CalledProcessError):
+        return {}
+
+    dates, date = {}, ''
+    for line in log.splitlines():
+        if line.startswith('@'):
+            date = line[1:]
+        elif line:
+            dates.setdefault(line, date)
+    return dates
+
+
+def _commit_date(path):
+    repository = _repository(os.path.dirname(path))
+    if repository is None:
+        return ''
+    return _commit_dates(repository).get(os.path.relpath(os.path.realpath(path), repository), '')
+
+
+def on_env(env, config, files):
+    for file in files.documentation_pages():
+        if file.page is None:
+            continue
+        # A blog listing changes with its posts, not with a file. No date is better than a false one.
+        generated = BLOG_VIEW.fullmatch(file.page.url) or not file.abs_src_path
+        date = '' if generated else _commit_date(file.abs_src_path)
+        # MkDocs stops when no page has a date, so the homepage can fall back to the date of the build.
+        if date or not file.page.is_homepage:
+            file.page.update_date = date
+    return env
 
 
 def _path(uri):

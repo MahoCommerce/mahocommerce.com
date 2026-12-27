@@ -46,11 +46,13 @@ def source_dir(config):
     if os.environ.get('MAHO_DOCS_CLONED') == target:
         return target
     ref = os.environ.get('MAHO_DOCS_REF', 'main')
+    # hooks/seo.py reads the date of each page from the history. An old clone in .cache can be shallow.
+    unshallow = ['--unshallow'] if os.path.isfile(os.path.join(target, '.git', 'shallow')) else []
     try:
         if not os.path.isdir(os.path.join(target, '.git')):
-            subprocess.run(['git', 'clone', '--quiet', '--depth=1', '--filter=blob:none', '--sparse', '--no-checkout', REPOSITORY, target], check=True)
+            subprocess.run(['git', 'clone', '--quiet', '--single-branch', '--filter=blob:none', '--sparse', '--no-checkout', REPOSITORY, target], check=True)
             subprocess.run(['git', '-C', target, 'sparse-checkout', 'set', '--no-cone', *SPARSE_PATHS], check=True)
-        subprocess.run(['git', '-C', target, 'fetch', '--quiet', '--depth=1', 'origin', ref], check=True)
+        subprocess.run(['git', '-C', target, 'fetch', '--quiet', *unshallow, 'origin', ref], check=True)
         subprocess.run(['git', '-C', target, 'checkout', '--quiet', '--force', '--detach', 'FETCH_HEAD'], check=True)
     except (OSError, subprocess.CalledProcessError) as error:
         raise PluginError(f'Cannot get the docs of Maho {ref}: {error}')
