@@ -15,6 +15,7 @@ from functools import lru_cache
 
 from mkdocs.plugins import event_priority
 
+REPOSITORY = 'https://github.com/MahoCommerce/mahocommerce.com.git'
 BLOG_VIEW = re.compile(r'blog/(?:(archive|category)/([^/]+)/)?(?:page/(\d+)/)?')
 
 
@@ -57,6 +58,20 @@ def _repository(directory):
         return os.path.realpath(_git(directory, 'rev-parse', '--show-toplevel').strip())
     except (OSError, subprocess.CalledProcessError):
         return None
+
+
+def on_config(config):
+    """Get the full history on Cloudflare Pages, which makes a shallow clone of this repository."""
+    directory = os.path.dirname(config.config_file_path)
+    if os.environ.get('CF_PAGES') != '1':
+        return
+    try:
+        if _git(directory, 'rev-parse', '--is-shallow-repository').strip() == 'true':
+            commit = _git(directory, 'rev-parse', 'HEAD').strip()
+            _git(directory, 'fetch', '--quiet', '--unshallow', REPOSITORY, commit)
+    except (OSError, subprocess.CalledProcessError) as error:
+        # The site is correct without the dates, so this does not stop the build.
+        print(f'The sitemap has no dates for the pages of this repository: {error}')
 
 
 # The cache makes the rebuilds of mkdocs serve fast.
