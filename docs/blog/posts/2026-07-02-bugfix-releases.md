@@ -1,4 +1,5 @@
 ---
+description: 'Starting with 26.7, the current Maho series receives bugfix releases such as 26.7.1 and 26.7.2. See how the automated backport process works.'
 date: 2026-07-02
 categories:
   - Development log

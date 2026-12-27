@@ -1,4 +1,5 @@
 ---
+description: 'The third week of Maho development: more CLI commands, a fixed web installer, a new cron system, portable autoloaders and new documentation.'
 date: 2024-08-14
 categories:
   - Development log

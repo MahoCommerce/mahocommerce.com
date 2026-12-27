@@ -1,4 +1,5 @@
 ---
+description: 'One month of Maho: the first public announcement, many cleanups, a simpler web and CLI installer, and the first security update.'
 date: 2024-08-20
 categories:
   - Development log

@@ -1,4 +1,5 @@
 ---
+description: 'How Maho keeps the code quality, CI and security settings of all its repositories in line, with one config file and a small open source PHP tool.'
 date: 2026-06-10
 categories:
   - Engineering

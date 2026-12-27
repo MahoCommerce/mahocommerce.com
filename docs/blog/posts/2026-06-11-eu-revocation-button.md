@@ -1,4 +1,5 @@
 ---
+description: 'From 19 June 2026, EU Directive 2023/2673 requires a revocation button in online shops. See what the law asks for and how Maho provides it.'
 date: 2026-06-11
 categories:
   - Feature spotlight

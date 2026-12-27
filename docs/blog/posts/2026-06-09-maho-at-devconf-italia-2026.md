@@ -1,4 +1,5 @@
 ---
+description: 'Fabrizio Balliano presents Maho at DevConf 2026 in Pavia, Italy, on 7 July 2026: its history, its tools and its future. Admission is free.'
 date: 2026-06-09
 categories:
   - Events

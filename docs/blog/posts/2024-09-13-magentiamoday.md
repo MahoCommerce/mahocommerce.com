@@ -1,4 +1,5 @@
 ---
+description: 'Maho makes its first live appearance at MagentiamoDay 2024, the Italian Magento community conference, on 11 October 2024 in Milan.'
 date: 2024-09-13
 categories:
   - Events

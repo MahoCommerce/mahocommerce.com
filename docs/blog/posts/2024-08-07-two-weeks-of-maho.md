@@ -1,4 +1,5 @@
 ---
+description: 'Two weeks after the birth of Maho, the project has its official logo, a limegreen compass, and the first pages of its documentation.'
 date: 2024-08-07
 categories:
   - Development log
