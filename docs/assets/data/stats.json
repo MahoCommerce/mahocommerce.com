@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "issues": {
     "all_time": {
-      "count": 281,
+      "count": 282,
       "median_hours": 5.6,
       "within_24h": 78,
       "within_48h": 84,
       "within_7d": 96
     },
     "last_12_months": {
-      "count": 259,
-      "median_hours": 5.1,
+      "count": 260,
+      "median_hours": 5.0,
       "within_24h": 79,
       "within_48h": 85,
       "within_7d": 97
     },
     "bugs": {
-      "count": 48,
+      "count": 49,
       "median_hours": 2.9,
-      "within_24h": 85,
+      "within_24h": 86,
       "within_48h": 94,
       "within_7d": 98
     }
@@ -31,7 +31,7 @@
     "headline_features": 116
   },
   "pull_requests": {
-    "merged": 1428,
+    "merged": 1429,
     "merged_latest_release": 171
   },
   "open_issues": 9,
